@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta del logo de Don Cebollín -->
+    <color name="don_verde_profundo">#FF036C2A</color>
+    <color name="don_verde_bosque">#FF025016</color>
+    <color name="don_verde_cinta">#FF1C4B22</color>
+    <color name="don_verde_brote">#FF8CC154</color>
+    <color name="don_lima">#FFC2F53D</color>
+    <color name="don_oliva">#FFA2A501</color>
+    <color name="don_crema">#FFF8F3C6</color>
+    <color name="don_naranja_zanahoria">#FFFA7B18</color>
+    <color name="don_rojo_tomate">#FFEC3F23</color>
+    <color name="don_cafe_contorno">#FF3B2915</color>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Verduleria_Don_Cebollon" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Verde del logo mientras carga la app (también es el fondo de la pantalla de inicio en Android 12+) -->
+        <item name="android:windowBackground">@color/don_verde_profundo</item>
+    </style>
+</resources>

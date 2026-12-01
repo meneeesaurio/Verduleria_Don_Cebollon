@@ -1,0 +1,9 @@
+<resources>
+
+    <style name="Theme.Verduleria_Don_Cebollon" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/don_verde_profundo</item>
+        <!-- Pantalla de inicio con el logo sobre el verde de la marca -->
+        <item name="android:windowSplashScreenBackground">@color/don_verde_profundo</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_don_cebollon_launcher_foreground</item>
+    </style>
+</resources>

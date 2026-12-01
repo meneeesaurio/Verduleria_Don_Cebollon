@@ -1,0 +1,25 @@
+package org.utl.verduleria_don_cebollon.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val DonVerdeProfundo = Color(0xFF036C2A)
+val DonVerdeBosque = Color(0xFF025016)
+val DonVerdeMedio = Color(0xFF038129)
+val DonVerdeHoja = Color(0xFF278A2C)
+val DonVerdeCinta = Color(0xFF1C4B22)
+val DonVerdeNoche = Color(0xFF0E2E10)
+val DonVerdePasto = Color(0xFF4D9C2B)
+val DonVerdeBrote = Color(0xFF8CC154)
+val DonVerdeFresco = Color(0xFF6DBC25)
+val DonVerdeLimaClaro = Color(0xFF9CDA29)
+val DonLima = Color(0xFFC2F53D)
+val DonOliva = Color(0xFFA2A501)
+val DonCrema = Color(0xFFF8F3C6)
+val DonCremaMedio = Color(0xFFEBE39A)
+val DonCremaOscuro = Color(0xFFD7C16C)
+val DonNaranjaZanahoria = Color(0xFFFA7B18)
+val DonRojoTomate = Color(0xFFEC3F23)
+val DonCoral = Color(0xFFDF574F)
+val DonMaderaClara = Color(0xFFC28D56)
+val DonMaderaOscura = Color(0xFF856C49)
+val DonCafeContorno = Color(0xFF3B2915)
